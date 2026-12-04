@@ -1,0 +1,13 @@
+stl_file,component,body,volume_cm3,size_x_mm,size_y_mm,size_z_mm
+Spur_Gear_(12_teeth).stl,Spur Gear (12 teeth),Body1,207.93,177.8,177.8,12.0
+Body[1].stl,Body[1],Body1,2.61,21.0,17.0,21.0
+Torso_Facade__Body1.stl,Torso Facade,Body1,2735.07,280.0,410.0,221.9
+Torso_Facade__Body3.stl,Torso Facade,Body3,2057.72,268.0,400.0,180.0
+Component8__Left_1.stl,Component8,Left 1,90.30,207.8,90.6,12.0
+Component8__Left_2.stl,Component8,Left 2,93.27,98.3,209.8,12.0
+Spur_Gear_(18_teeth).stl,Spur Gear (18 teeth),Body1,30.31,60.0,59.4,15.0
+Right_1.stl,Right 1,Right 1,89.23,90.8,206.4,12.0
+Right_2.stl,Right 2,Body1,89.32,206.4,94.1,12.0
+Dynamixel_bracket.stl,Dynamixel bracket,Body1,33.34,73.8,65.1,40.0
+Spur_Gear_(90_teeth).stl,Spur Gear (90 teeth),Body1,187.12,276.0,275.9,12.0
+Component1.stl,Component1,Body1,75.00,100.0,150.0,5.0

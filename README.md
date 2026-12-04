@@ -22,6 +22,19 @@ motor_angle_target = motor_angle_desired_deg + k * MOTOR_PERIOD_DEG
 term the plate takes the long way round and can run through the cable. With it, commanding 0° from 10°
 moves 10° back, not 350° forward. That logic is `extended_position_control()` in `initialize.py`.
 
+## CAD
+
+![Torso V3, CAD](docs/images/torso-v3-cad.png)
+
+| File | What it is |
+| --- | --- |
+| `cad/torso-v3.step`, `cad/stl/` | Torso V3: the printed facade (case) |
+| `cad/torso-gears-5-to-1/` | The 18-tooth pinion and 90-tooth plate gear (5:1) |
+| `cad/lazy-susan-torso/` | Full torso on the Lazy Susan base: facade, storage boards, Dynamixel bracket, gears |
+| `cad/BOM.md` | Printed, cut and bought parts (draft: items marked CHECK still to confirm) |
+
+Exported from Fusion; units are millimetres. The mechanism is the MSP team's design (see Credits).
+
 ## Hardware
 
 | Item | What I used |
