@@ -1,0 +1,4 @@
+stl_file,component,body,volume_cm3,size_x_mm,size_y_mm,size_z_mm
+Torso_Facade__Body1.stl,Torso Facade,Body1,2735.07,280.0,410.0,221.9
+Torso_Facade__Body3.stl,Torso Facade,Body3,2057.72,268.0,400.0,180.0
+Body[1].stl,Body[1],Body1,2.61,21.0,17.0,21.0
