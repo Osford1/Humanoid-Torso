@@ -7,9 +7,8 @@ way round.
 
 Lab script, not a library: no trajectory planner, no ROS node, no test suite.
 
-> **Read [Known issues](#known-issues) before running it.** Until
-> [#4](https://github.com/Osford1/Humanoid-Torso/pull/4) is merged, `basic_torso_control.py` stops with
-> a `TypeError` during setup, before the motor moves.
+> **Read [Known issues](#known-issues) before running it.** Two bugs are still open: the port
+> name is hard-coded, and the wait loop can hang on a negative goal.
 
 ![Torso assembly clip](docs/images/torso-assembly.gif)
 
@@ -134,13 +133,9 @@ moves 10° back, not 350° forward. That logic is `extended_position_control()` 
 Found by reading the code and dry-running it against a fake `dynamixel_sdk` on 2026-12-05. Not yet
 checked on the hardware.
 
-1. **Setup crashes.** Lines 73, 80, 83, 86 and 91–93 of `basic_torso_control.py` call the helpers in
-   `initialize.py` without the `packetHandler` argument, for example
-   `init.readOperatingMode(portHandler, DXL_ID, OPERATING_MODE_ADDRESS)`. The helpers take
-   `packetHandler` first, so the script stops at line 73 with
-   `TypeError: readOperatingMode() missing 1 required positional argument`. Fixed in
-   [#4](https://github.com/Osford1/Humanoid-Torso/pull/4), which passes `packetHandler` first, as line
-   70 does; with that fix the dry run completes.
+1. **Setup crash (fixed 2026-12-05).** Seven setup calls used to leave out the `packetHandler`
+   argument, so the script stopped at line 73 with a `TypeError`. Fixed in
+   [#4](https://github.com/Osford1/Humanoid-Torso/pull/4); the dry run now completes.
 2. **`DEVICENAME` is ignored.** Line 51 opens `PortHandler("COM4")` directly.
 3. **The wait loop can hang on a negative goal.** The short-path logic can pick a negative motor goal
    (for example plate 350° from a start of 0° gives −568 counts). The present position is read back
