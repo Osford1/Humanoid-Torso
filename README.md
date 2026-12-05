@@ -98,8 +98,25 @@ Ran on the bench with the real mechanism. The script's loop is polling-based, so
 line per iteration; it was written to watch the joint settle, not to drive the robot. Next step was
 feeding this from the robot's control layer instead of the terminal, which never happened in this file.
 
-<!-- TODO(owner): no photo of the base plate and gear pair in the repo. Add one to docs/screenshots/ and
-reference it here. -->
+## Pictures
+
+All from slide 10, *Humanoid Torso*.
+
+![Humanoid torso, white case](docs/images/torso-case-finished.jpg)
+*PLA case: wood filler finish with paint.*
+
+![Torso case, second view](docs/images/torso-case-side.jpg)
+*Same shell from the other side, with the upper section angled.*
+
+![Aluminium extrusion frame](docs/images/torso-frame.png)
+*Aluminium extrusion frame, T-nuts for adjustable sizing.*
+
+![Lazy Susan base](docs/images/torso-lazy-susan.png)
+*Lazy Susan structure: low-friction rotation base, being fitted on the round base plate.*
+
+![Torso assembly clip](docs/images/torso-assembly.gif)
+*Bench clip of the torso build.*
+[video: torso-assembly.mp4](docs/videos/torso-assembly.mp4)
 
 ## Files
 
