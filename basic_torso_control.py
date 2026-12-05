@@ -52,7 +52,7 @@ portHandler = PortHandler("COM4")
 packetHandler = PacketHandler(PROTOCOL_VERSION)
 
 # Open port and set Baud rate 
-# exception handling, oepnPort and setBaudrate() functions returns a boolean value, it indicates success of failure
+# exception handling, openPort and setBaudrate() functions returns a boolean value that indicates success or failure
 if portHandler.openPort():
     print("succeeded to open the port")
 else: 
