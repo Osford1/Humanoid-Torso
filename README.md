@@ -7,8 +7,9 @@ way round.
 
 Lab script, not a library: no trajectory planner, no ROS node, no test suite.
 
-> **Read [Known issues](#known-issues) before running it.** The committed `basic_torso_control.py`
-> stops with a `TypeError` during setup, before the motor moves.
+> **Read [Known issues](#known-issues) before running it.** Until
+> [#4](https://github.com/Osford1/Humanoid-Torso/pull/4) is merged, `basic_torso_control.py` stops with
+> a `TypeError` during setup, before the motor moves.
 
 ![Torso assembly clip](docs/images/torso-assembly.gif)
 
@@ -137,8 +138,9 @@ checked on the hardware.
    `initialize.py` without the `packetHandler` argument, for example
    `init.readOperatingMode(portHandler, DXL_ID, OPERATING_MODE_ADDRESS)`. The helpers take
    `packetHandler` first, so the script stops at line 73 with
-   `TypeError: readOperatingMode() missing 1 required positional argument`. Passing `packetHandler`
-   as the first argument, as line 70 does, should fix it.
+   `TypeError: readOperatingMode() missing 1 required positional argument`. Fixed in
+   [#4](https://github.com/Osford1/Humanoid-Torso/pull/4), which passes `packetHandler` first, as line
+   70 does; with that fix the dry run completes.
 2. **`DEVICENAME` is ignored.** Line 51 opens `PortHandler("COM4")` directly.
 3. **The wait loop can hang on a negative goal.** The short-path logic can pick a negative motor goal
    (for example plate 350° from a start of 0° gives −568 counts). The present position is read back
