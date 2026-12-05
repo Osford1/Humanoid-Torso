@@ -70,27 +70,27 @@ else:
 init.enable_Torque(packetHandler, portHandler, DXL_ID, TORQUE_ENABLE_ADDRESS, data)
 
 # read the operating mode 
-init.readOperatingMode(portHandler, DXL_ID, OPERATING_MODE_ADDRESS)
+init.readOperatingMode(packetHandler, portHandler, DXL_ID, OPERATING_MODE_ADDRESS)
 
 # Disable the torque 
 packetHandler.write1ByteTxRx(portHandler, DXL_ID, TORQUE_ENABLE_ADDRESS, 0)
 print("Disabling torque to set operating mode")
 
 # set operating mode
-init.setOperatingMode(portHandler, DXL_ID, OPERATING_MODE_ADDRESS)
+init.setOperatingMode(packetHandler, portHandler, DXL_ID, OPERATING_MODE_ADDRESS)
 
 # set acceleration profile
-init.setAccelerationProfile(portHandler, DXL_ID, PROFILE_ACCELERATION_ADDRESS, PROFILE_ACCELERATION)
+init.setAccelerationProfile(packetHandler, portHandler, DXL_ID, PROFILE_ACCELERATION_ADDRESS, PROFILE_ACCELERATION)
 
 # set velocity profile
-init.setVelocityProfile(portHandler, DXL_ID, PROFILE_VELOCITY_ADDRESS, PROFILE_VELOCITY)
+init.setVelocityProfile(packetHandler, portHandler, DXL_ID, PROFILE_VELOCITY_ADDRESS, PROFILE_VELOCITY)
 
 print("Setting the motion profile (accel/velocity)")
 
 # setting PID gains:
-init.setPosition_P_gain(portHandler, DXL_ID, POSITION_P_GAIN_ADDRESS, POSITION_P_GAIN)
-init.setPosition_I_gain(portHandler, DXL_ID, POSITION_I_GAIN_ADDRESS, POSITION_I_GAIN)
-init.setPosition_D_gain(portHandler, DXL_ID, POSITION_D_GAIN_ADDRESS, POSITION_D_GAIN)
+init.setPosition_P_gain(packetHandler, portHandler, DXL_ID, POSITION_P_GAIN_ADDRESS, POSITION_P_GAIN)
+init.setPosition_I_gain(packetHandler, portHandler, DXL_ID, POSITION_I_GAIN_ADDRESS, POSITION_I_GAIN)
+init.setPosition_D_gain(packetHandler, portHandler, DXL_ID, POSITION_D_GAIN_ADDRESS, POSITION_D_GAIN)
 
 # Enabling torque
 print("Enabling torque")
